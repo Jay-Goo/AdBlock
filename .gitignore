@@ -5,6 +5,3 @@
 __pycache__/
 *.pyc
 .venv/
-
-# Locally downloaded Android installer
-*.apk
