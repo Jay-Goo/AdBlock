@@ -1,0 +1,35 @@
+name: 更新 AdGuard DNS 全量规则
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adguard-dns-full-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: 生成全量规则
+        run: python3 scripts/generate_rules.py
+
+      - name: 提交有变化的规则
+        run: |
+          git add -- dist/adguard-dns-full.txt
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: 更新 AdGuard DNS 全量规则'
+          git push
