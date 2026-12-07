@@ -1,0 +1,27 @@
+LICENSE
+  s_79e07b11014d6b::t_967c326d36e575 1-702
+dist/adguard-dns-full.txt
+  s_79e07b11014d6b::t_3b067e58f171f3 1-1025
+README.md
+  s_79e07b11014d6b::t_6a0d6c6d3cff19 2-55
+scripts/generate_rules.py
+  s_79e07b11014d6b::t_41d075735f2aac 1-133
+.gitignore
+  s_79e07b11014d6b::t_84b9c570bb3b43 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "969c67c8ee2b59c8d28557f8d3bcad84aa9f5fd6",
+  "prompts": {},
+  "sessions": {
+    "s_79e07b11014d6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f45-2ef1-7553-8ab0-1dc093edcff7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jaygoo <gujinjie@yalla.live>"
+    }
+  }
+}
