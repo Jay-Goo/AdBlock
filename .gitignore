@@ -1,0 +1,10 @@
+# macOS metadata
+.DS_Store
+
+# Python cache and local virtual environments
+__pycache__/
+*.pyc
+.venv/
+
+# Locally downloaded Android installer
+*.apk
